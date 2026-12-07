@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080d19"/><stop offset="1" stop-color="#172746"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop stop-color="#78b7ff"/><stop offset="1" stop-color="#a393ff"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#b)"/><circle cx="1000" cy="100" r="270" fill="#78b7ff" opacity=".08"/>
+<text x="88" y="180" fill="#78b7ff" font-family="Arial" font-size="26" font-weight="700" letter-spacing="5">PYTHON DEVELOPER · AI AUTOMATION</text>
+<text x="88" y="300" fill="#f3f6fc" font-family="Arial" font-size="92" font-weight="700">Mohan K R</text>
+<text x="90" y="365" fill="#bdc9dc" font-family="Arial" font-size="30">GenAI · LLMs · FastAPI · Full Stack</text>
+<text x="90" y="475" fill="#9aa8bd" font-family="Arial" font-size="22">Professional Portfolio · mohankr22.github.io/Profile_Page</text>
+<rect x="930" y="190" width="150" height="150" rx="42" fill="url(#a)"/><text x="1005" y="285" text-anchor="middle" fill="#08111f" font-family="Arial" font-size="48" font-weight="700">MK</text>
+</svg>
